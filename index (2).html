@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Badge &amp; Shadow Gizlilik Politikası</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
+<style>
+/* düz, okunur bir belge: tek sütun, üstte dil seçimi, iki dil alt alta */
+:root{
+  --bg:#f5f6f4; --yuzey:#ffffff; --yazi:#1d2124; --soluk:#5b646b; --cizgi:#d9dedf; --vurgu:#b8862a;
+  --baslik:"Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --govde:"Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#15181a; --yuzey:#1d2124; --yazi:#e6e9ea; --soluk:#9aa3a8; --cizgi:#30373b; --vurgu:#e0a83e; color-scheme:dark } }
+:root[data-theme="dark"]{ --bg:#15181a; --yuzey:#1d2124; --yazi:#e6e9ea; --soluk:#9aa3a8; --cizgi:#30373b; --vurgu:#e0a83e; color-scheme:dark }
+*{box-sizing:border-box}
+body{ margin:0; background:var(--bg); color:var(--yazi); font-family:var(--govde); font-size:16px; line-height:1.65;
+  padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)); padding-block:32px 56px }
+.sayfa{ max-width:44rem; margin:0 auto; display:flex; flex-direction:column; gap:40px }
+header{ display:flex; flex-direction:column; gap:10px; border-bottom:2px solid var(--vurgu); padding-bottom:20px }
+.etiket{ font-family:var(--baslik); font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--vurgu); font-weight:700 }
+h1{ font-family:var(--baslik); font-size:clamp(1.8rem, 5vw, 2.4rem); line-height:1.15; margin:0; text-wrap:balance }
+.ust{ color:var(--soluk); font-size:14px; margin:0 }
+nav{ display:flex; gap:8px; flex-wrap:wrap }
+nav a{ font-family:var(--baslik); font-weight:500; font-size:14px; color:var(--yazi); text-decoration:none; border:1px solid var(--cizgi); background:var(--yuzey); padding:6px 14px; border-radius:999px }
+nav a:hover, nav a:focus-visible{ border-color:var(--vurgu); outline:none }
+section{ display:flex; flex-direction:column; gap:6px }
+h2{ font-family:var(--baslik); font-size:1.5rem; margin:0 0 6px }
+h3{ font-family:var(--baslik); font-size:1.08rem; margin:18px 0 0 }
+p, li{ margin:0 }
+ul{ margin:4px 0 0; padding-left:1.2rem; display:flex; flex-direction:column; gap:4px }
+.tablo{ overflow-x:auto; margin-top:6px }
+table{ border-collapse:collapse; width:100%; min-width:30rem; font-size:14.5px; background:var(--yuzey) }
+th, td{ text-align:left; padding:9px 12px; border:1px solid var(--cizgi); vertical-align:top }
+th{ font-family:var(--baslik); font-weight:500; color:var(--soluk) }
+a{ color:var(--vurgu) }
+.eposta{ font-weight:600; user-select:all; word-break:break-all }
+hr{ border:0; border-top:1px solid var(--cizgi); margin:0 }
+</style>
+</head>
+<body>
+
+<div class="sayfa">
+  <header>
+    <span class="etiket">Badge &amp; Shadow</span>
+    <h1>Gizlilik Politikası · Privacy Policy</h1>
+    <p class="ust">Yürürlük tarihi / Effective date: 28.11.2026 · Paket / Package: com.saoclabs.badgeandshadow · Geliştirici / Developer: SAOC Labs</p>
+    <nav><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
+  </header>
+
+  <section id="tr" lang="tr">
+    <h2>Türkçe</h2>
+    <p>Bu politika, Android oyunu <b>Badge &amp; Shadow</b>'un ("oyun") hangi verileri kullandığını açıklar. Kısaca: oyun hiçbir kişisel veri toplamaz ve hiçbir veriyi kimseyle paylaşmaz.</p>
+
+    <h3>Toplanan veriler</h3>
+    <p>Oyun hesap açtırmaz; adınızı, e-postanızı, telefon numaranızı, konumunuzu, rehberinizi ya da fotoğraflarınızı istemez ve toplamaz. Oyunda reklam, analiz aracı veya üçüncü taraf hizmeti yoktur.</p>
+
+    <h3>İnternet bağlantısı</h3>
+    <p>Oyun tamamen çevrimdışı çalışır ve internet izni istemez. Oyunun içindeki hiçbir bilgi cihazınızdan dışarı gönderilmez.</p>
+
+    <h3>Cihazınızda saklananlar</h3>
+    <p>Oyundaki ilerlemeniz (kayıt dosyaları, seçimleriniz, ayarlarınız) yalnızca cihazınızda, oyunun kendi depolama alanında saklanır. Bu bilgilere bizim erişimimiz yoktur.</p>
+
+    <h3>Seçenekleriniz</h3>
+    <ul>
+      <li>Kayıtlarınızı oyunun menüsünden silebilirsiniz.</li>
+      <li>Oyunu kaldırdığınızda cihazınızdaki bütün oyun verileri de silinir.</li>
+    </ul>
+
+    <h3>Yaş sınırı</h3>
+    <p>Oyun; şiddet, suç ve uyuşturucu gibi yetişkin temaları işleyen bir hikâye oyunudur ve 16 yaş ve üzeri kullanıcılara yöneliktir. Çocuklardan veri toplamayız; zaten hiç kimseden veri toplamayız.</p>
+
+    <h3>Değişiklikler</h3>
+    <p>Oyuna ileride reklam ya da çevrimiçi bir özellik eklenirse bu politika güncellenir ve güncel hali bu sayfada, yeni yürürlük tarihiyle yayınlanır.</p>
+
+    <h3>İletişim</h3>
+    <p>Sorularınız için: <span class="eposta">salihocakci9702@gmail.com</span></p>
+  </section>
+
+  <hr>
+
+  <section id="en" lang="en">
+    <h2>English</h2>
+    <p>This policy explains what data the Android game <b>Badge &amp; Shadow</b> ("the game") uses. In short: the game does not collect any personal data and does not share any data with anyone.</p>
+
+    <h3>Data collected</h3>
+    <p>The game does not require an account and does not ask for or collect your name, email, phone number, location, contacts or photos. The game contains no ads, no analytics and no third-party services.</p>
+
+    <h3>Internet connection</h3>
+    <p>The game works fully offline and does not request internet permission. Nothing from the game is ever sent from your device.</p>
+
+    <h3>Stored on your device</h3>
+    <p>Your game progress (save files, choices, settings) is stored only on your device, in the game's own storage. We have no access to it.</p>
+
+    <h3>Your choices</h3>
+    <ul>
+      <li>You can delete your saves from the game's menu.</li>
+      <li>Uninstalling the game deletes all of its data from your device.</li>
+    </ul>
+
+    <h3>Age</h3>
+    <p>The game is a story game dealing with mature themes such as violence, crime and drugs, and is intended for users aged 16 and over. We do not collect data from children; we do not collect data from anyone.</p>
+
+    <h3>Changes</h3>
+    <p>If ads or online features are ever added to the game, this policy will be updated and the new version will be posted on this page with a new effective date.</p>
+
+    <h3>Contact</h3>
+    <p>Questions: <span class="eposta">salihocakci9702@gmail.com</span></p>
+  </section>
+</div>
+</body>
+</html>
